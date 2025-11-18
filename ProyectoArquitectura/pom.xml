@@ -7,7 +7,9 @@
     <packaging>jar</packaging>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>24</maven.compiler.source>
         <maven.compiler.release>24</maven.compiler.release>
+        <maven.compiler.target>24</maven.compiler.target>
         <exec.mainClass>epn.arquitectura.proyectoarquitectura.ProyectoArquitectura</exec.mainClass>
     </properties>
 </project>
